@@ -1,0 +1,8 @@
+
+function PrintPaySlip() {
+  return (
+    <div>PrintPaySlip</div>
+  )
+}
+
+export default PrintPaySlip
